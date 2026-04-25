@@ -1,0 +1,7 @@
+
+name: mcp-calculator
+services:  
+  app:
+    language: dotnet
+    project: ./AppHost/AppHost.csproj
+    host: containerapp

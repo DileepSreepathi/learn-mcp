@@ -1,0 +1,27 @@
+{
+	"servers": {
+		"weather": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"mcpdemo.cs"
+			],
+			"cwd": "${workspaceFolder}"
+		},
+"calculator-mcp-dotnet": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "/Users/dileepsreepathi/Work_stuff/AI/MCP/McpCalServer/McpCalServer.csproj"
+      ]
+    },
+	"calc-mcp" : {
+		"type" : "http",
+		"url" : "http://localhost:5157/mcp"
+	}
+	},
+	"inputs": []
+}

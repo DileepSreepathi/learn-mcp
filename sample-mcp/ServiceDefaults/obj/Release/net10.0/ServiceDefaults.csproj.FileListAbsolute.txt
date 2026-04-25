@@ -1,0 +1,12 @@
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/bin/Release/net10.0/ServiceDefaults.deps.json
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/bin/Release/net10.0/ServiceDefaults.dll
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/bin/Release/net10.0/ServiceDefaults.pdb
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.csproj.AssemblyReference.cache
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.AssemblyInfoInputs.cache
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.AssemblyInfo.cs
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.dll
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/refint/ServiceDefaults.dll
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ServiceDefaults.pdb
+/Users/dileepsreepathi/Work_stuff/AI/MCP/sample-mcp/ServiceDefaults/obj/Release/net10.0/ref/ServiceDefaults.dll

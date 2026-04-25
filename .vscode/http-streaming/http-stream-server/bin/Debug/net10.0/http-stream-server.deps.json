@@ -1,0 +1,95 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "http-stream-server/1.0.0": {
+        "dependencies": {
+          "ModelContextProtocol.AspNetCore": "0.9.0-preview.2"
+        },
+        "runtime": {
+          "http-stream-server.dll": {}
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/10.3.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "10.3.0.0",
+            "fileVersion": "10.300.26.10911"
+          }
+        }
+      },
+      "ModelContextProtocol/0.9.0-preview.2": {
+        "dependencies": {
+          "ModelContextProtocol.Core": "0.9.0-preview.2"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.dll": {
+            "assemblyVersion": "0.9.0.0",
+            "fileVersion": "0.9.0.0"
+          }
+        }
+      },
+      "ModelContextProtocol.AspNetCore/0.9.0-preview.2": {
+        "dependencies": {
+          "ModelContextProtocol": "0.9.0-preview.2"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.AspNetCore.dll": {
+            "assemblyVersion": "0.9.0.0",
+            "fileVersion": "0.9.0.0"
+          }
+        }
+      },
+      "ModelContextProtocol.Core/0.9.0-preview.2": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.3.0"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.Core.dll": {
+            "assemblyVersion": "0.9.0.0",
+            "fileVersion": "0.9.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "http-stream-server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.AI.Abstractions/10.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hDjDvUERvUH3HBMs2MDusOcGJBjAHOG5pJIU2x/HZEa4e1UthNKt89cwMi3B+ogJo6skki1XFjfgGN3ksnVqvQ==",
+      "path": "microsoft.extensions.ai.abstractions/10.3.0",
+      "hashPath": "microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512"
+    },
+    "ModelContextProtocol/0.9.0-preview.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vMSN6KbH9kfLtogHg3OIJvxTPE7PjWXAl8TQrd8162+Gn4spKBrvAyqkG9nPKlAOgSeX7ioGbOb1zOY4rn2sGA==",
+      "path": "modelcontextprotocol/0.9.0-preview.2",
+      "hashPath": "modelcontextprotocol.0.9.0-preview.2.nupkg.sha512"
+    },
+    "ModelContextProtocol.AspNetCore/0.9.0-preview.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5u7d/oOpGNqZLvdyXBJZ7QAXSIK7ZVJ2VKZN6KNzz8zprbL2MgsD4V7GNltlzWouyOmEIPDr5AmnVZ30FjWSAg==",
+      "path": "modelcontextprotocol.aspnetcore/0.9.0-preview.2",
+      "hashPath": "modelcontextprotocol.aspnetcore.0.9.0-preview.2.nupkg.sha512"
+    },
+    "ModelContextProtocol.Core/0.9.0-preview.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GYGzcA5s6Ox8rg5Xe9w0kLinAsxvOmg4Yl2T5oAAL4Xhd6ErX1WIewL0I5Zkpmn//QaJbN+adtfonpNCFXbm2A==",
+      "path": "modelcontextprotocol.core/0.9.0-preview.2",
+      "hashPath": "modelcontextprotocol.core.0.9.0-preview.2.nupkg.sha512"
+    }
+  }
+}
